@@ -1,0 +1,8 @@
+eggRandomizerBtn.MouseButton1Click:Connect(function()
+    local success, err = pcall(function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/idkgimah/Eggrandomizer/refs/heads/main/Eggesp"))()
+    end)
+    if not success then
+        warn("Failed to run Egg Randomizer script:", err)
+    end
+end)
